@@ -48,9 +48,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "No visa needed · Online ED Card required within 7 days before arrival.",
         "baseWeather": {"highC": 29, "seaC": 27, "rainPct": 12, "rainyDays": 0, "cond": "Sunny & breezy"},
         "routes": {
-            "YYZ": {"price": 548, "typicalLow": 760, "typicalHigh": 1020, "duration": "5h 10m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 668, "typicalLow": 860, "typicalHigh": 1180, "duration": "8h 25m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
-            "YVR": {"price": 719, "typicalLow": 910, "typicalHigh": 1240, "duration": "9h 40m", "stops": "1 stop", "airline": "Air Canada / United"},
+            "YYZ": {"price": 790, "typicalLow": 760, "typicalHigh": 1150, "duration": "5h 10m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 1040, "typicalLow": 920, "typicalHigh": 1380, "duration": "8h 25m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
+            "YVR": {"price": 1090, "typicalLow": 980, "typicalHigh": 1450, "duration": "9h 40m", "stops": "1 stop", "airline": "Air Canada / United"},
         },
     },
     {
@@ -68,9 +68,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "Very low crime · No visa needed for stays up to 6 months.",
         "baseWeather": {"highC": 28, "seaC": 27, "rainPct": 14, "rainyDays": 0, "cond": "Clear & warm"},
         "routes": {
-            "YYZ": {"price": 512, "typicalLow": 690, "typicalHigh": 940, "duration": "4h 05m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 639, "typicalLow": 820, "typicalHigh": 1090, "duration": "7h 50m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
-            "YVR": {"price": 698, "typicalLow": 870, "typicalHigh": 1190, "duration": "8h 55m", "stops": "1 stop", "airline": "Air Canada / Delta"},
+            "YYZ": {"price": 720, "typicalLow": 680, "typicalHigh": 1040, "duration": "4h 05m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 960, "typicalLow": 880, "typicalHigh": 1290, "duration": "7h 50m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
+            "YVR": {"price": 1020, "typicalLow": 940, "typicalHigh": 1380, "duration": "8h 55m", "stops": "1 stop", "airline": "Air Canada / Delta"},
         },
     },
     {
@@ -88,9 +88,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "No visa needed · Classic dry-season beach weather all winter.",
         "baseWeather": {"highC": 29, "seaC": 27, "rainPct": 18, "rainyDays": 0, "cond": "Mostly sunny"},
         "routes": {
-            "YYZ": {"price": 589, "typicalLow": 760, "typicalHigh": 990, "duration": "5h 20m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 734, "typicalLow": 910, "typicalHigh": 1210, "duration": "9h 10m", "stops": "1 stop", "airline": "Air Canada"},
-            "YVR": {"price": 785, "typicalLow": 950, "typicalHigh": 1290, "duration": "10h 15m", "stops": "1 stop", "airline": "Air Canada"},
+            "YYZ": {"price": 840, "typicalLow": 780, "typicalHigh": 1160, "duration": "5h 20m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 1080, "typicalLow": 960, "typicalHigh": 1420, "duration": "9h 10m", "stops": "1 stop", "airline": "Air Canada"},
+            "YVR": {"price": 1140, "typicalLow": 1020, "typicalHigh": 1490, "duration": "10h 15m", "stops": "1 stop", "airline": "Air Canada"},
         },
     },
     {
@@ -108,9 +108,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "Outside hurricane belt · Free Digital Immigration Card required online.",
         "baseWeather": {"highC": 29, "seaC": 27, "rainPct": 15, "rainyDays": 0, "cond": "Bright & dry"},
         "routes": {
-            "YYZ": {"price": 564, "typicalLow": 730, "typicalHigh": 980, "duration": "5h 15m", "stops": "Nonstop", "airline": "Air Canada"},
-            "YWG": {"price": 718, "typicalLow": 890, "typicalHigh": 1180, "duration": "8h 45m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
-            "YVR": {"price": 759, "typicalLow": 920, "typicalHigh": 1250, "duration": "9h 55m", "stops": "1 stop", "airline": "Air Canada"},
+            "YYZ": {"price": 810, "typicalLow": 760, "typicalHigh": 1120, "duration": "5h 15m", "stops": "Nonstop", "airline": "Air Canada"},
+            "YWG": {"price": 1060, "typicalLow": 940, "typicalHigh": 1390, "duration": "8h 45m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
+            "YVR": {"price": 1120, "typicalLow": 990, "typicalHigh": 1460, "duration": "9h 55m", "stops": "1 stop", "airline": "Air Canada"},
         },
     },
     {
@@ -128,9 +128,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "No visa needed · Online electronic immigration form within 3 days of arrival.",
         "baseWeather": {"highC": 28, "seaC": 27, "rainPct": 24, "rainyDays": 0, "cond": "Warm & tropical"},
         "routes": {
-            "YYZ": {"price": 625, "typicalLow": 790, "typicalHigh": 1050, "duration": "5h 25m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 779, "typicalLow": 930, "typicalHigh": 1240, "duration": "9h 25m", "stops": "1 stop", "airline": "Air Canada"},
-            "YVR": {"price": 829, "typicalLow": 980, "typicalHigh": 1310, "duration": "10h 30m", "stops": "1 stop", "airline": "Air Canada"},
+            "YYZ": {"price": 890, "typicalLow": 820, "typicalHigh": 1220, "duration": "5h 25m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 1120, "typicalLow": 990, "typicalHigh": 1480, "duration": "9h 25m", "stops": "1 stop", "airline": "Air Canada"},
+            "YVR": {"price": 1190, "typicalLow": 1060, "typicalHigh": 1560, "duration": "10h 30m", "stops": "1 stop", "airline": "Air Canada"},
         },
     },
     {
@@ -148,9 +148,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "No visa needed · 365 beaches with gentle Caribbean winter surf.",
         "baseWeather": {"highC": 28, "seaC": 26, "rainPct": 19, "rainyDays": 0, "cond": "Sunny & calm"},
         "routes": {
-            "YYZ": {"price": 642, "typicalLow": 780, "typicalHigh": 1020, "duration": "4h 55m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 788, "typicalLow": 920, "typicalHigh": 1220, "duration": "9h 05m", "stops": "1 stop", "airline": "Air Canada"},
-            "YVR": {"price": 845, "typicalLow": 990, "typicalHigh": 1290, "duration": "10h 10m", "stops": "1 stop", "airline": "Air Canada"},
+            "YYZ": {"price": 870, "typicalLow": 800, "typicalHigh": 1190, "duration": "4h 55m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 1090, "typicalLow": 970, "typicalHigh": 1450, "duration": "9h 05m", "stops": "1 stop", "airline": "Air Canada"},
+            "YVR": {"price": 1160, "typicalLow": 1040, "typicalHigh": 1520, "duration": "10h 10m", "stops": "1 stop", "airline": "Air Canada"},
         },
     },
     {
@@ -168,9 +168,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "No visa needed · Often cooler than true beach weather in Jan.",
         "baseWeather": {"highC": 20, "seaC": 20, "rainPct": 34, "rainyDays": 1, "cond": "Mild & breezy"},
         "routes": {
-            "YYZ": {"price": 468, "typicalLow": 580, "typicalHigh": 790, "duration": "2h 55m", "stops": "Nonstop", "airline": "Air Canada / BermudAir"},
-            "YWG": {"price": 615, "typicalLow": 760, "typicalHigh": 980, "duration": "6h 40m", "stops": "1 stop", "airline": "Air Canada"},
-            "YVR": {"price": 689, "typicalLow": 820, "typicalHigh": 1060, "duration": "8h 25m", "stops": "1 stop", "airline": "Air Canada"},
+            "YYZ": {"price": 590, "typicalLow": 560, "typicalHigh": 840, "duration": "2h 55m", "stops": "Nonstop", "airline": "Air Canada / BermudAir"},
+            "YWG": {"price": 820, "typicalLow": 760, "typicalHigh": 1120, "duration": "6h 40m", "stops": "1 stop", "airline": "Air Canada"},
+            "YVR": {"price": 910, "typicalLow": 840, "typicalHigh": 1220, "duration": "8h 25m", "stops": "1 stop", "airline": "Air Canada"},
         },
     },
     {
@@ -188,9 +188,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "US preclearance available at YYZ/YWG/YVR · Valid passport or NEXUS.",
         "baseWeather": {"highC": 25, "seaC": 24, "rainPct": 16, "rainyDays": 0, "cond": "Sunny & mild"},
         "routes": {
-            "YYZ": {"price": 296, "typicalLow": 410, "typicalHigh": 590, "duration": "3h 15m", "stops": "Nonstop", "airline": "Air Canada / Porter"},
-            "YWG": {"price": 418, "typicalLow": 540, "typicalHigh": 760, "duration": "5h 30m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
-            "YVR": {"price": 495, "typicalLow": 610, "typicalHigh": 840, "duration": "5h 40m", "stops": "Nonstop", "airline": "Air Canada"},
+            "YYZ": {"price": 460, "typicalLow": 420, "typicalHigh": 690, "duration": "3h 15m", "stops": "Nonstop", "airline": "Air Canada / Porter"},
+            "YWG": {"price": 620, "typicalLow": 560, "typicalHigh": 880, "duration": "5h 30m", "stops": "1 stop", "airline": "WestJet / Air Canada"},
+            "YVR": {"price": 690, "typicalLow": 620, "typicalHigh": 950, "duration": "5h 40m", "stops": "Nonstop", "airline": "Air Canada"},
         },
     },
     {
@@ -208,9 +208,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "US preclearance available · Nonstop winter flights from YVR.",
         "baseWeather": {"highC": 27, "seaC": 25, "rainPct": 15, "rainyDays": 0, "cond": "Warm & sunny"},
         "routes": {
-            "YYZ": {"price": 695, "typicalLow": 820, "typicalHigh": 1120, "duration": "10h 15m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 589, "typicalLow": 760, "typicalHigh": 1040, "duration": "8h 45m", "stops": "1 stop", "airline": "WestJet"},
-            "YVR": {"price": 412, "typicalLow": 580, "typicalHigh": 830, "duration": "6h 15m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
+            "YYZ": {"price": 940, "typicalLow": 860, "typicalHigh": 1280, "duration": "10h 15m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 860, "typicalLow": 790, "typicalHigh": 1180, "duration": "8h 45m", "stops": "1 stop", "airline": "WestJet"},
+            "YVR": {"price": 640, "typicalLow": 580, "typicalHigh": 920, "duration": "6h 15m", "stops": "Nonstop", "airline": "Air Canada / WestJet"},
         },
     },
     {
@@ -228,9 +228,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "US preclearance available · Whale-watching season peaks in Jan–Feb.",
         "baseWeather": {"highC": 27, "seaC": 25, "rainPct": 13, "rainyDays": 0, "cond": "Golden & sunny"},
         "routes": {
-            "YYZ": {"price": 745, "typicalLow": 870, "typicalHigh": 1180, "duration": "10h 30m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
-            "YWG": {"price": 618, "typicalLow": 790, "typicalHigh": 1080, "duration": "8h 30m", "stops": "1 stop", "airline": "WestJet"},
-            "YVR": {"price": 428, "typicalLow": 610, "typicalHigh": 860, "duration": "6h 05m", "stops": "Nonstop", "airline": "WestJet / Air Canada"},
+            "YYZ": {"price": 980, "typicalLow": 890, "typicalHigh": 1340, "duration": "10h 30m", "stops": "1 stop", "airline": "Air Canada / WestJet"},
+            "YWG": {"price": 890, "typicalLow": 820, "typicalHigh": 1240, "duration": "8h 30m", "stops": "1 stop", "airline": "WestJet"},
+            "YVR": {"price": 660, "typicalLow": 600, "typicalHigh": 960, "duration": "6h 05m", "stops": "Nonstop", "airline": "WestJet / Air Canada"},
         },
     },
     {
@@ -248,9 +248,9 @@ DESTINATIONS: list[dict[str, Any]] = [
         "entryNote": "US preclearance available · Check Florida health notice for Tampa Bay.",
         "baseWeather": {"highC": 22, "seaC": 20, "rainPct": 17, "rainyDays": 0, "cond": "Sunny & crisp"},
         "routes": {
-            "YYZ": {"price": 279, "typicalLow": 380, "typicalHigh": 550, "duration": "3h 05m", "stops": "Nonstop", "airline": "Air Canada / Porter"},
-            "YWG": {"price": 398, "typicalLow": 510, "typicalHigh": 720, "duration": "5h 20m", "stops": "1 stop", "airline": "WestJet"},
-            "YVR": {"price": 512, "typicalLow": 620, "typicalHigh": 850, "duration": "6h 55m", "stops": "1 stop", "airline": "Air Canada / United"},
+            "YYZ": {"price": 430, "typicalLow": 390, "typicalHigh": 640, "duration": "3h 05m", "stops": "Nonstop", "airline": "Air Canada / Porter"},
+            "YWG": {"price": 590, "typicalLow": 530, "typicalHigh": 820, "duration": "5h 20m", "stops": "1 stop", "airline": "WestJet"},
+            "YVR": {"price": 680, "typicalLow": 620, "typicalHigh": 920, "duration": "6h 55m", "stops": "1 stop", "airline": "Air Canada / United"},
         },
     },
 ]

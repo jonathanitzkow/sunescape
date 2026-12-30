@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T23:11:42+00:00",
-  "updatedDateLabel": "Dec 28, 2026",
+  "updatedAt": "2026-12-30T20:57:59+00:00",
+  "updatedDateLabel": "Dec 30, 2026",
   "advisorySource": "live-travel-gc-ca",
   "priceSource": "benchmark",
   "safeDestinations": [
@@ -25,25 +25,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 548,
+          "price": 790,
           "typicalLow": 760,
-          "typicalHigh": 1020,
+          "typicalHigh": 1150,
           "duration": "5h 10m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 668,
-          "typicalLow": 860,
-          "typicalHigh": 1180,
+          "price": 1040,
+          "typicalLow": 920,
+          "typicalHigh": 1380,
           "duration": "8h 25m",
           "stops": "1 stop",
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 719,
-          "typicalLow": 910,
-          "typicalHigh": 1240,
+          "price": 1090,
+          "typicalLow": 980,
+          "typicalHigh": 1450,
           "duration": "9h 40m",
           "stops": "1 stop",
           "airline": "Air Canada / United"
@@ -71,25 +71,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 512,
-          "typicalLow": 690,
-          "typicalHigh": 940,
+          "price": 720,
+          "typicalLow": 680,
+          "typicalHigh": 1040,
           "duration": "4h 05m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 639,
-          "typicalLow": 820,
-          "typicalHigh": 1090,
+          "price": 960,
+          "typicalLow": 880,
+          "typicalHigh": 1290,
           "duration": "7h 50m",
           "stops": "1 stop",
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 698,
-          "typicalLow": 870,
-          "typicalHigh": 1190,
+          "price": 1020,
+          "typicalLow": 940,
+          "typicalHigh": 1380,
           "duration": "8h 55m",
           "stops": "1 stop",
           "airline": "Air Canada / Delta"
@@ -117,25 +117,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 589,
-          "typicalLow": 760,
-          "typicalHigh": 990,
+          "price": 840,
+          "typicalLow": 780,
+          "typicalHigh": 1160,
           "duration": "5h 20m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 734,
-          "typicalLow": 910,
-          "typicalHigh": 1210,
+          "price": 1080,
+          "typicalLow": 960,
+          "typicalHigh": 1420,
           "duration": "9h 10m",
           "stops": "1 stop",
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 785,
-          "typicalLow": 950,
-          "typicalHigh": 1290,
+          "price": 1140,
+          "typicalLow": 1020,
+          "typicalHigh": 1490,
           "duration": "10h 15m",
           "stops": "1 stop",
           "airline": "Air Canada"
@@ -163,25 +163,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 564,
-          "typicalLow": 730,
-          "typicalHigh": 980,
+          "price": 810,
+          "typicalLow": 760,
+          "typicalHigh": 1120,
           "duration": "5h 15m",
           "stops": "Nonstop",
           "airline": "Air Canada"
         },
         "YWG": {
-          "price": 718,
-          "typicalLow": 890,
-          "typicalHigh": 1180,
+          "price": 1060,
+          "typicalLow": 940,
+          "typicalHigh": 1390,
           "duration": "8h 45m",
           "stops": "1 stop",
           "airline": "Air Canada / WestJet"
         },
         "YVR": {
-          "price": 759,
-          "typicalLow": 920,
-          "typicalHigh": 1250,
+          "price": 1120,
+          "typicalLow": 990,
+          "typicalHigh": 1460,
           "duration": "9h 55m",
           "stops": "1 stop",
           "airline": "Air Canada"
@@ -209,25 +209,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 625,
-          "typicalLow": 790,
-          "typicalHigh": 1050,
+          "price": 890,
+          "typicalLow": 820,
+          "typicalHigh": 1220,
           "duration": "5h 25m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 779,
-          "typicalLow": 930,
-          "typicalHigh": 1240,
+          "price": 1120,
+          "typicalLow": 990,
+          "typicalHigh": 1480,
           "duration": "9h 25m",
           "stops": "1 stop",
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 829,
-          "typicalLow": 980,
-          "typicalHigh": 1310,
+          "price": 1190,
+          "typicalLow": 1060,
+          "typicalHigh": 1560,
           "duration": "10h 30m",
           "stops": "1 stop",
           "airline": "Air Canada"
@@ -255,25 +255,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 642,
-          "typicalLow": 780,
-          "typicalHigh": 1020,
+          "price": 870,
+          "typicalLow": 800,
+          "typicalHigh": 1190,
           "duration": "4h 55m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 788,
-          "typicalLow": 920,
-          "typicalHigh": 1220,
+          "price": 1090,
+          "typicalLow": 970,
+          "typicalHigh": 1450,
           "duration": "9h 05m",
           "stops": "1 stop",
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 845,
-          "typicalLow": 990,
-          "typicalHigh": 1290,
+          "price": 1160,
+          "typicalLow": 1040,
+          "typicalHigh": 1520,
           "duration": "10h 10m",
           "stops": "1 stop",
           "airline": "Air Canada"
@@ -301,25 +301,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 468,
-          "typicalLow": 580,
-          "typicalHigh": 790,
+          "price": 590,
+          "typicalLow": 560,
+          "typicalHigh": 840,
           "duration": "2h 55m",
           "stops": "Nonstop",
           "airline": "Air Canada / BermudAir"
         },
         "YWG": {
-          "price": 615,
+          "price": 820,
           "typicalLow": 760,
-          "typicalHigh": 980,
+          "typicalHigh": 1120,
           "duration": "6h 40m",
           "stops": "1 stop",
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 689,
-          "typicalLow": 820,
-          "typicalHigh": 1060,
+          "price": 910,
+          "typicalLow": 840,
+          "typicalHigh": 1220,
           "duration": "8h 25m",
           "stops": "1 stop",
           "airline": "Air Canada"
@@ -347,25 +347,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 296,
-          "typicalLow": 410,
-          "typicalHigh": 590,
+          "price": 460,
+          "typicalLow": 420,
+          "typicalHigh": 690,
           "duration": "3h 15m",
           "stops": "Nonstop",
           "airline": "Air Canada / Porter"
         },
         "YWG": {
-          "price": 418,
-          "typicalLow": 540,
-          "typicalHigh": 760,
+          "price": 620,
+          "typicalLow": 560,
+          "typicalHigh": 880,
           "duration": "5h 30m",
           "stops": "1 stop",
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 495,
-          "typicalLow": 610,
-          "typicalHigh": 840,
+          "price": 690,
+          "typicalLow": 620,
+          "typicalHigh": 950,
           "duration": "5h 40m",
           "stops": "Nonstop",
           "airline": "Air Canada"
@@ -393,25 +393,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 695,
-          "typicalLow": 820,
-          "typicalHigh": 1120,
+          "price": 940,
+          "typicalLow": 860,
+          "typicalHigh": 1280,
           "duration": "10h 15m",
           "stops": "1 stop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 589,
-          "typicalLow": 760,
-          "typicalHigh": 1040,
+          "price": 860,
+          "typicalLow": 790,
+          "typicalHigh": 1180,
           "duration": "8h 45m",
           "stops": "1 stop",
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 412,
+          "price": 640,
           "typicalLow": 580,
-          "typicalHigh": 830,
+          "typicalHigh": 920,
           "duration": "6h 15m",
           "stops": "Nonstop",
           "airline": "Air Canada / WestJet"
@@ -439,25 +439,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 745,
-          "typicalLow": 870,
-          "typicalHigh": 1180,
+          "price": 980,
+          "typicalLow": 890,
+          "typicalHigh": 1340,
           "duration": "10h 30m",
           "stops": "1 stop",
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 618,
-          "typicalLow": 790,
-          "typicalHigh": 1080,
+          "price": 890,
+          "typicalLow": 820,
+          "typicalHigh": 1240,
           "duration": "8h 30m",
           "stops": "1 stop",
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 428,
-          "typicalLow": 610,
-          "typicalHigh": 860,
+          "price": 660,
+          "typicalLow": 600,
+          "typicalHigh": 960,
           "duration": "6h 05m",
           "stops": "Nonstop",
           "airline": "WestJet / Air Canada"
@@ -485,25 +485,25 @@
       },
       "routes": {
         "YYZ": {
-          "price": 279,
-          "typicalLow": 380,
-          "typicalHigh": 550,
+          "price": 430,
+          "typicalLow": 390,
+          "typicalHigh": 640,
           "duration": "3h 05m",
           "stops": "Nonstop",
           "airline": "Air Canada / Porter"
         },
         "YWG": {
-          "price": 398,
-          "typicalLow": 510,
-          "typicalHigh": 720,
+          "price": 590,
+          "typicalLow": 530,
+          "typicalHigh": 820,
           "duration": "5h 20m",
           "stops": "1 stop",
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 512,
+          "price": 680,
           "typicalLow": 620,
-          "typicalHigh": 850,
+          "typicalHigh": 920,
           "duration": "6h 55m",
           "stops": "1 stop",
           "airline": "Air Canada / United"
@@ -563,905 +563,905 @@
   ],
   "weatherCache": {
     "aruba": {
-      "2026-12-28": {
-        "highC": 30,
-        "rainPct": 22,
-        "code": 51
-      },
-      "2026-12-29": {
-        "highC": 30,
-        "rainPct": 8,
-        "code": 51
-      },
       "2026-12-30": {
-        "highC": 29,
-        "rainPct": 55,
-        "code": 53
+        "highC": 30,
+        "rainPct": 41,
+        "code": 51
       },
       "2026-12-31": {
         "highC": 30,
-        "rainPct": 16,
-        "code": 51
-      },
-      "2027-01-01": {
-        "highC": 30,
-        "rainPct": 32,
-        "code": 51
-      },
-      "2027-01-02": {
-        "highC": 29,
-        "rainPct": 45,
-        "code": 53
-      },
-      "2027-01-03": {
-        "highC": 28,
-        "rainPct": 65,
-        "code": 53
-      },
-      "2027-01-04": {
-        "highC": 29,
-        "rainPct": 61,
-        "code": 51
-      },
-      "2027-01-05": {
-        "highC": 29,
-        "rainPct": 59,
-        "code": 51
-      },
-      "2027-01-06": {
-        "highC": 28,
-        "rainPct": 31,
-        "code": 51
-      },
-      "2027-01-07": {
-        "highC": 29,
-        "rainPct": 22,
-        "code": 51
-      },
-      "2027-01-08": {
-        "highC": 29,
-        "rainPct": 20,
-        "code": 51
-      },
-      "2027-01-09": {
-        "highC": 29,
-        "rainPct": 12,
-        "code": 51
-      },
-      "2027-01-10": {
-        "highC": 30,
-        "rainPct": 16,
-        "code": 51
-      },
-      "2027-01-11": {
-        "highC": 30,
-        "rainPct": 12,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 27,
-        "rainPct": 10,
-        "code": 51
-      }
-    },
-    "grand-cayman": {
-      "2026-12-28": {
-        "highC": 28,
-        "rainPct": 88,
-        "code": 55
-      },
-      "2026-12-29": {
-        "highC": 28,
-        "rainPct": 67,
-        "code": 51
-      },
-      "2026-12-30": {
-        "highC": 27,
-        "rainPct": 76,
-        "code": 80
-      },
-      "2026-12-31": {
-        "highC": 26,
-        "rainPct": 90,
-        "code": 80
-      },
-      "2027-01-01": {
-        "highC": 27,
-        "rainPct": 52,
-        "code": 53
-      },
-      "2027-01-02": {
-        "highC": 26,
-        "rainPct": 25,
-        "code": 1
-      },
-      "2027-01-03": {
-        "highC": 26,
-        "rainPct": 12,
-        "code": 51
-      },
-      "2027-01-04": {
-        "highC": 28,
         "rainPct": 24,
-        "code": 2
-      },
-      "2027-01-05": {
-        "highC": 28,
-        "rainPct": 41,
         "code": 51
-      },
-      "2027-01-06": {
-        "highC": 28,
-        "rainPct": 48,
-        "code": 1
-      },
-      "2027-01-07": {
-        "highC": 29,
-        "rainPct": 47,
-        "code": 2
-      },
-      "2027-01-08": {
-        "highC": 28,
-        "rainPct": 39,
-        "code": 53
-      },
-      "2027-01-09": {
-        "highC": 27,
-        "rainPct": 27,
-        "code": 55
-      },
-      "2027-01-10": {
-        "highC": 28,
-        "rainPct": 27,
-        "code": 51
-      },
-      "2027-01-11": {
-        "highC": 28,
-        "rainPct": 27,
-        "code": 3
-      },
-      "2027-01-12": {
-        "highC": 27,
-        "rainPct": 29,
-        "code": 80
-      }
-    },
-    "barbados": {
-      "2026-12-28": {
-        "highC": 29,
-        "rainPct": 83,
-        "code": 51
-      },
-      "2026-12-29": {
-        "highC": 30,
-        "rainPct": 0,
-        "code": 2
-      },
-      "2026-12-30": {
-        "highC": 30,
-        "rainPct": 0,
-        "code": 3
-      },
-      "2026-12-31": {
-        "highC": 31,
-        "rainPct": 4,
-        "code": 3
       },
       "2027-01-01": {
-        "highC": 31,
-        "rainPct": 20,
-        "code": 3
-      },
-      "2027-01-02": {
         "highC": 30,
-        "rainPct": 45,
-        "code": 80
-      },
-      "2027-01-03": {
-        "highC": 29,
-        "rainPct": 57,
-        "code": 53
-      },
-      "2027-01-04": {
-        "highC": 30,
-        "rainPct": 55,
+        "rainPct": 16,
         "code": 51
       },
-      "2027-01-05": {
-        "highC": 29,
+      "2027-01-02": {
+        "highC": 28,
         "rainPct": 49,
-        "code": 53
-      },
-      "2027-01-06": {
-        "highC": 30,
-        "rainPct": 43,
-        "code": 51
-      },
-      "2027-01-07": {
-        "highC": 31,
-        "rainPct": 31,
-        "code": 0
-      },
-      "2027-01-08": {
-        "highC": 30,
-        "rainPct": 38,
-        "code": 53
-      },
-      "2027-01-09": {
-        "highC": 30,
-        "rainPct": 41,
-        "code": 51
-      },
-      "2027-01-10": {
-        "highC": 30,
-        "rainPct": 47,
-        "code": 51
-      },
-      "2027-01-11": {
-        "highC": 30,
-        "rainPct": 42,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 29,
-        "rainPct": 29,
-        "code": 51
-      }
-    },
-    "curacao": {
-      "2026-12-28": {
-        "highC": 30,
-        "rainPct": 61,
-        "code": 51
-      },
-      "2026-12-29": {
-        "highC": 31,
-        "rainPct": 6,
-        "code": 2
-      },
-      "2026-12-30": {
-        "highC": 30,
-        "rainPct": 18,
-        "code": 51
-      },
-      "2026-12-31": {
-        "highC": 30,
-        "rainPct": 22,
-        "code": 51
-      },
-      "2027-01-01": {
-        "highC": 30,
-        "rainPct": 22,
-        "code": 51
-      },
-      "2027-01-02": {
-        "highC": 30,
-        "rainPct": 37,
-        "code": 51
+        "code": 80
       },
       "2027-01-03": {
-        "highC": 29,
-        "rainPct": 53,
-        "code": 55
+        "highC": 28,
+        "rainPct": 71,
+        "code": 53
       },
       "2027-01-04": {
-        "highC": 30,
-        "rainPct": 55,
+        "highC": 28,
+        "rainPct": 71,
         "code": 51
       },
       "2027-01-05": {
-        "highC": 30,
-        "rainPct": 58,
+        "highC": 28,
+        "rainPct": 47,
         "code": 51
       },
       "2027-01-06": {
-        "highC": 30,
-        "rainPct": 43,
-        "code": 51
-      },
-      "2027-01-07": {
-        "highC": 30,
-        "rainPct": 29,
-        "code": 51
-      },
-      "2027-01-08": {
         "highC": 30,
         "rainPct": 25,
         "code": 51
       },
-      "2027-01-09": {
-        "highC": 30,
+      "2027-01-07": {
+        "highC": 31,
         "rainPct": 20,
-        "code": 53
+        "code": 1
       },
-      "2027-01-10": {
+      "2027-01-08": {
         "highC": 30,
         "rainPct": 14,
         "code": 51
       },
-      "2027-01-11": {
-        "highC": 31,
-        "rainPct": 16,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 31,
-        "rainPct": 23,
-        "code": 3
-      }
-    },
-    "saint-lucia": {
-      "2026-12-28": {
-        "highC": 29,
-        "rainPct": 80,
-        "code": 51
-      },
-      "2026-12-29": {
-        "highC": 30,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2026-12-30": {
-        "highC": 30,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2026-12-31": {
-        "highC": 30,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2027-01-01": {
-        "highC": 30,
-        "rainPct": 16,
-        "code": 51
-      },
-      "2027-01-02": {
-        "highC": 29,
-        "rainPct": 80,
-        "code": 81
-      },
-      "2027-01-03": {
-        "highC": 29,
-        "rainPct": 94,
-        "code": 53
-      },
-      "2027-01-04": {
-        "highC": 29,
-        "rainPct": 85,
-        "code": 51
-      },
-      "2027-01-05": {
-        "highC": 30,
-        "rainPct": 88,
-        "code": 51
-      },
-      "2027-01-06": {
-        "highC": 29,
-        "rainPct": 84,
-        "code": 51
-      },
-      "2027-01-07": {
-        "highC": 30,
-        "rainPct": 73,
-        "code": 51
-      },
-      "2027-01-08": {
-        "highC": 30,
-        "rainPct": 65,
-        "code": 3
-      },
       "2027-01-09": {
-        "highC": 30,
-        "rainPct": 67,
+        "highC": 29,
+        "rainPct": 10,
         "code": 51
       },
       "2027-01-10": {
-        "highC": 29,
-        "rainPct": 61,
-        "code": 51
-      },
-      "2027-01-11": {
-        "highC": 30,
-        "rainPct": 57,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 29,
-        "rainPct": 33,
-        "code": 51
-      }
-    },
-    "antigua": {
-      "2026-12-28": {
-        "highC": 29,
-        "rainPct": 4,
-        "code": 3
-      },
-      "2026-12-29": {
-        "highC": 29,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2026-12-30": {
         "highC": 30,
         "rainPct": 6,
         "code": 51
       },
-      "2026-12-31": {
-        "highC": 29,
-        "rainPct": 33,
+      "2027-01-11": {
+        "highC": 30,
+        "rainPct": 10,
         "code": 51
       },
-      "2027-01-01": {
-        "highC": 28,
-        "rainPct": 22,
-        "code": 53
+      "2027-01-12": {
+        "highC": 30,
+        "rainPct": 16,
+        "code": 2
       },
-      "2027-01-02": {
+      "2027-01-13": {
         "highC": 30,
         "rainPct": 12,
+        "code": 51
+      },
+      "2027-01-14": {
+        "highC": 27,
+        "rainPct": 10,
         "code": 1
-      },
-      "2027-01-03": {
-        "highC": 29,
-        "rainPct": 37,
-        "code": 51
-      },
-      "2027-01-04": {
+      }
+    },
+    "grand-cayman": {
+      "2026-12-30": {
         "highC": 28,
-        "rainPct": 48,
-        "code": 51
+        "rainPct": 78,
+        "code": 81
       },
-      "2027-01-05": {
+      "2026-12-31": {
+        "highC": 26,
+        "rainPct": 94,
+        "code": 81
+      },
+      "2027-01-01": {
         "highC": 27,
         "rainPct": 57,
         "code": 51
       },
-      "2027-01-06": {
-        "highC": 27,
-        "rainPct": 51,
-        "code": 80
-      },
-      "2027-01-07": {
-        "highC": 26,
-        "rainPct": 49,
-        "code": 80
-      },
-      "2027-01-08": {
-        "highC": 27,
-        "rainPct": 41,
-        "code": 80
-      },
-      "2027-01-09": {
-        "highC": 27,
-        "rainPct": 41,
-        "code": 80
-      },
-      "2027-01-10": {
-        "highC": 28,
-        "rainPct": 33,
-        "code": 51
-      },
-      "2027-01-11": {
-        "highC": 28,
-        "rainPct": 31,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 27,
-        "rainPct": 25,
-        "code": 51
-      }
-    },
-    "bermuda": {
-      "2026-12-28": {
-        "highC": 23,
-        "rainPct": 84,
-        "code": 53
-      },
-      "2026-12-29": {
-        "highC": 22,
-        "rainPct": 47,
-        "code": 53
-      },
-      "2026-12-30": {
-        "highC": 22,
-        "rainPct": 51,
-        "code": 53
-      },
-      "2026-12-31": {
-        "highC": 20,
-        "rainPct": 73,
-        "code": 63
-      },
-      "2027-01-01": {
-        "highC": 19,
-        "rainPct": 80,
-        "code": 80
-      },
       "2027-01-02": {
-        "highC": 19,
-        "rainPct": 41,
-        "code": 53
+        "highC": 26,
+        "rainPct": 16,
+        "code": 2
       },
       "2027-01-03": {
-        "highC": 19,
-        "rainPct": 86,
-        "code": 95
+        "highC": 27,
+        "rainPct": 35,
+        "code": 51
       },
       "2027-01-04": {
-        "highC": 18,
-        "rainPct": 82,
+        "highC": 27,
+        "rainPct": 37,
         "code": 51
       },
       "2027-01-05": {
-        "highC": 18,
-        "rainPct": 30,
+        "highC": 28,
+        "rainPct": 50,
         "code": 51
       },
       "2027-01-06": {
-        "highC": 18,
-        "rainPct": 17,
+        "highC": 28,
+        "rainPct": 50,
         "code": 51
       },
       "2027-01-07": {
-        "highC": 18,
-        "rainPct": 18,
-        "code": 2
+        "highC": 28,
+        "rainPct": 36,
+        "code": 51
       },
       "2027-01-08": {
-        "highC": 20,
-        "rainPct": 39,
+        "highC": 26,
+        "rainPct": 33,
         "code": 51
       },
       "2027-01-09": {
-        "highC": 20,
-        "rainPct": 51,
-        "code": 51
+        "highC": 25,
+        "rainPct": 47,
+        "code": 3
       },
       "2027-01-10": {
-        "highC": 20,
+        "highC": 27,
         "rainPct": 32,
         "code": 3
       },
       "2027-01-11": {
-        "highC": 22,
-        "rainPct": 33,
-        "code": 53
-      },
-      "2027-01-12": {
-        "highC": 21,
-        "rainPct": 41,
-        "code": 51
-      }
-    },
-    "fort-lauderdale": {
-      "2026-12-28": {
-        "highC": 20,
-        "rainPct": 0,
-        "code": 3
-      },
-      "2026-12-29": {
-        "highC": 18,
-        "rainPct": 1,
-        "code": 3
-      },
-      "2026-12-30": {
-        "highC": 22,
-        "rainPct": 11,
-        "code": 3
-      },
-      "2026-12-31": {
-        "highC": 21,
-        "rainPct": 11,
-        "code": 51
-      },
-      "2027-01-01": {
-        "highC": 22,
-        "rainPct": 4,
-        "code": 3
-      },
-      "2027-01-02": {
-        "highC": 23,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2027-01-03": {
-        "highC": 22,
-        "rainPct": 5,
-        "code": 51
-      },
-      "2027-01-04": {
-        "highC": 23,
-        "rainPct": 16,
-        "code": 51
-      },
-      "2027-01-05": {
-        "highC": 23,
-        "rainPct": 26,
-        "code": 51
-      },
-      "2027-01-06": {
-        "highC": 24,
-        "rainPct": 27,
-        "code": 51
-      },
-      "2027-01-07": {
-        "highC": 24,
-        "rainPct": 43,
-        "code": 80
-      },
-      "2027-01-08": {
-        "highC": 26,
-        "rainPct": 47,
-        "code": 80
-      },
-      "2027-01-09": {
-        "highC": 27,
-        "rainPct": 23,
-        "code": 1
-      },
-      "2027-01-10": {
-        "highC": 26,
-        "rainPct": 19,
-        "code": 3
-      },
-      "2027-01-11": {
-        "highC": 26,
-        "rainPct": 21,
-        "code": 51
-      },
-      "2027-01-12": {
-        "highC": 27,
-        "rainPct": 27,
-        "code": 55
-      }
-    },
-    "honolulu": {
-      "2026-12-28": {
-        "highC": 26,
-        "rainPct": 59,
-        "code": 51
-      },
-      "2026-12-29": {
-        "highC": 25,
-        "rainPct": 73,
-        "code": 51
-      },
-      "2026-12-30": {
-        "highC": 25,
-        "rainPct": 13,
-        "code": 51
-      },
-      "2026-12-31": {
-        "highC": 24,
-        "rainPct": 27,
-        "code": 51
-      },
-      "2027-01-01": {
-        "highC": 26,
-        "rainPct": 20,
-        "code": 3
-      },
-      "2027-01-02": {
-        "highC": 26,
-        "rainPct": 21,
-        "code": 3
-      },
-      "2027-01-03": {
-        "highC": 26,
-        "rainPct": 29,
-        "code": 1
-      },
-      "2027-01-04": {
-        "highC": 26,
-        "rainPct": 9,
-        "code": 3
-      },
-      "2027-01-05": {
-        "highC": 27,
-        "rainPct": 4,
-        "code": 3
-      },
-      "2027-01-06": {
         "highC": 28,
-        "rainPct": 8,
-        "code": 45
-      },
-      "2027-01-07": {
-        "highC": 28,
-        "rainPct": 2,
-        "code": 1
-      },
-      "2027-01-08": {
-        "highC": 28,
-        "rainPct": 1,
-        "code": 45
-      },
-      "2027-01-09": {
-        "highC": 27,
-        "rainPct": 2,
-        "code": 3
-      },
-      "2027-01-10": {
-        "highC": 28,
-        "rainPct": 6,
-        "code": 45
-      },
-      "2027-01-11": {
-        "highC": 26,
-        "rainPct": 6,
+        "rainPct": 22,
         "code": 2
       },
       "2027-01-12": {
+        "highC": 29,
+        "rainPct": 12,
+        "code": 53
+      },
+      "2027-01-13": {
+        "highC": 27,
+        "rainPct": 28,
+        "code": 53
+      },
+      "2027-01-14": {
+        "highC": 27,
+        "rainPct": 48,
+        "code": 51
+      }
+    },
+    "barbados": {
+      "2026-12-30": {
+        "highC": 30,
+        "rainPct": 0,
+        "code": 3
+      },
+      "2026-12-31": {
+        "highC": 30,
+        "rainPct": 0,
+        "code": 2
+      },
+      "2027-01-01": {
+        "highC": 31,
+        "rainPct": 25,
+        "code": 51
+      },
+      "2027-01-02": {
+        "highC": 30,
+        "rainPct": 31,
+        "code": 80
+      },
+      "2027-01-03": {
+        "highC": 30,
+        "rainPct": 42,
+        "code": 53
+      },
+      "2027-01-04": {
+        "highC": 31,
+        "rainPct": 39,
+        "code": 2
+      },
+      "2027-01-05": {
+        "highC": 30,
+        "rainPct": 42,
+        "code": 51
+      },
+      "2027-01-06": {
+        "highC": 30,
+        "rainPct": 43,
+        "code": 51
+      },
+      "2027-01-07": {
+        "highC": 30,
+        "rainPct": 41,
+        "code": 51
+      },
+      "2027-01-08": {
+        "highC": 30,
+        "rainPct": 27,
+        "code": 51
+      },
+      "2027-01-09": {
+        "highC": 30,
+        "rainPct": 25,
+        "code": 2
+      },
+      "2027-01-10": {
+        "highC": 30,
+        "rainPct": 22,
+        "code": 3
+      },
+      "2027-01-11": {
+        "highC": 31,
+        "rainPct": 29,
+        "code": 1
+      },
+      "2027-01-12": {
+        "highC": 30,
+        "rainPct": 24,
+        "code": 51
+      },
+      "2027-01-13": {
+        "highC": 30,
+        "rainPct": 24,
+        "code": 51
+      },
+      "2027-01-14": {
         "highC": 28,
+        "rainPct": 26,
+        "code": 51
+      }
+    },
+    "curacao": {
+      "2026-12-30": {
+        "highC": 30,
+        "rainPct": 19,
+        "code": 51
+      },
+      "2026-12-31": {
+        "highC": 30,
+        "rainPct": 20,
+        "code": 51
+      },
+      "2027-01-01": {
+        "highC": 31,
+        "rainPct": 4,
+        "code": 51
+      },
+      "2027-01-02": {
+        "highC": 29,
+        "rainPct": 73,
+        "code": 81
+      },
+      "2027-01-03": {
+        "highC": 29,
+        "rainPct": 73,
+        "code": 53
+      },
+      "2027-01-04": {
+        "highC": 28,
+        "rainPct": 67,
+        "code": 51
+      },
+      "2027-01-05": {
+        "highC": 29,
+        "rainPct": 51,
+        "code": 51
+      },
+      "2027-01-06": {
+        "highC": 31,
+        "rainPct": 37,
+        "code": 1
+      },
+      "2027-01-07": {
+        "highC": 32,
+        "rainPct": 24,
+        "code": 51
+      },
+      "2027-01-08": {
+        "highC": 30,
+        "rainPct": 23,
+        "code": 51
+      },
+      "2027-01-09": {
+        "highC": 31,
+        "rainPct": 12,
+        "code": 3
+      },
+      "2027-01-10": {
+        "highC": 31,
+        "rainPct": 8,
+        "code": 51
+      },
+      "2027-01-11": {
+        "highC": 31,
+        "rainPct": 8,
+        "code": 3
+      },
+      "2027-01-12": {
+        "highC": 31,
+        "rainPct": 14,
+        "code": 3
+      },
+      "2027-01-13": {
+        "highC": 31,
+        "rainPct": 16,
+        "code": 1
+      },
+      "2027-01-14": {
+        "highC": 31,
+        "rainPct": 19,
+        "code": 1
+      }
+    },
+    "saint-lucia": {
+      "2026-12-30": {
+        "highC": 30,
+        "rainPct": 2,
+        "code": 3
+      },
+      "2026-12-31": {
+        "highC": 30,
+        "rainPct": 0,
+        "code": 2
+      },
+      "2027-01-01": {
+        "highC": 30,
+        "rainPct": 25,
+        "code": 2
+      },
+      "2027-01-02": {
+        "highC": 30,
+        "rainPct": 90,
+        "code": 51
+      },
+      "2027-01-03": {
+        "highC": 30,
+        "rainPct": 87,
+        "code": 53
+      },
+      "2027-01-04": {
+        "highC": 30,
+        "rainPct": 78,
+        "code": 51
+      },
+      "2027-01-05": {
+        "highC": 30,
+        "rainPct": 76,
+        "code": 51
+      },
+      "2027-01-06": {
+        "highC": 30,
+        "rainPct": 82,
+        "code": 51
+      },
+      "2027-01-07": {
+        "highC": 30,
+        "rainPct": 63,
+        "code": 1
+      },
+      "2027-01-08": {
+        "highC": 30,
+        "rainPct": 59,
+        "code": 51
+      },
+      "2027-01-09": {
+        "highC": 30,
+        "rainPct": 53,
+        "code": 51
+      },
+      "2027-01-10": {
+        "highC": 31,
+        "rainPct": 63,
+        "code": 51
+      },
+      "2027-01-11": {
+        "highC": 31,
+        "rainPct": 51,
+        "code": 2
+      },
+      "2027-01-12": {
+        "highC": 30,
+        "rainPct": 53,
+        "code": 51
+      },
+      "2027-01-13": {
+        "highC": 30,
+        "rainPct": 49,
+        "code": 51
+      },
+      "2027-01-14": {
+        "highC": 28,
+        "rainPct": 26,
+        "code": 51
+      }
+    },
+    "antigua": {
+      "2026-12-30": {
+        "highC": 29,
+        "rainPct": 4,
+        "code": 3
+      },
+      "2026-12-31": {
+        "highC": 29,
+        "rainPct": 35,
+        "code": 51
+      },
+      "2027-01-01": {
+        "highC": 30,
+        "rainPct": 33,
+        "code": 51
+      },
+      "2027-01-02": {
+        "highC": 30,
+        "rainPct": 14,
+        "code": 3
+      },
+      "2027-01-03": {
+        "highC": 29,
+        "rainPct": 66,
+        "code": 51
+      },
+      "2027-01-04": {
+        "highC": 28,
+        "rainPct": 44,
+        "code": 51
+      },
+      "2027-01-05": {
+        "highC": 29,
+        "rainPct": 33,
+        "code": 51
+      },
+      "2027-01-06": {
+        "highC": 29,
+        "rainPct": 41,
+        "code": 51
+      },
+      "2027-01-07": {
+        "highC": 30,
+        "rainPct": 35,
+        "code": 51
+      },
+      "2027-01-08": {
+        "highC": 30,
+        "rainPct": 29,
+        "code": 51
+      },
+      "2027-01-09": {
+        "highC": 28,
+        "rainPct": 28,
+        "code": 53
+      },
+      "2027-01-10": {
+        "highC": 28,
+        "rainPct": 33,
+        "code": 53
+      },
+      "2027-01-11": {
+        "highC": 28,
+        "rainPct": 31,
+        "code": 3
+      },
+      "2027-01-12": {
+        "highC": 28,
+        "rainPct": 35,
+        "code": 51
+      },
+      "2027-01-13": {
+        "highC": 28,
+        "rainPct": 29,
+        "code": 1
+      },
+      "2027-01-14": {
+        "highC": 27,
+        "rainPct": 27,
+        "code": 51
+      }
+    },
+    "bermuda": {
+      "2026-12-30": {
+        "highC": 22,
+        "rainPct": 95,
+        "code": 53
+      },
+      "2026-12-31": {
+        "highC": 20,
+        "rainPct": 96,
+        "code": 63
+      },
+      "2027-01-01": {
+        "highC": 20,
+        "rainPct": 100,
+        "code": 95
+      },
+      "2027-01-02": {
+        "highC": 19,
+        "rainPct": 63,
+        "code": 51
+      },
+      "2027-01-03": {
+        "highC": 19,
+        "rainPct": 90,
+        "code": 53
+      },
+      "2027-01-04": {
+        "highC": 19,
+        "rainPct": 61,
+        "code": 55
+      },
+      "2027-01-05": {
+        "highC": 18,
+        "rainPct": 35,
+        "code": 51
+      },
+      "2027-01-06": {
+        "highC": 17,
+        "rainPct": 18,
+        "code": 51
+      },
+      "2027-01-07": {
+        "highC": 17,
+        "rainPct": 22,
+        "code": 51
+      },
+      "2027-01-08": {
+        "highC": 20,
+        "rainPct": 40,
+        "code": 96
+      },
+      "2027-01-09": {
+        "highC": 20,
+        "rainPct": 53,
+        "code": 53
+      },
+      "2027-01-10": {
+        "highC": 21,
+        "rainPct": 36,
+        "code": 51
+      },
+      "2027-01-11": {
+        "highC": 20,
+        "rainPct": 41,
+        "code": 51
+      },
+      "2027-01-12": {
+        "highC": 20,
+        "rainPct": 33,
+        "code": 51
+      },
+      "2027-01-13": {
+        "highC": 22,
+        "rainPct": 33,
+        "code": 51
+      },
+      "2027-01-14": {
+        "highC": 22,
+        "rainPct": 40,
+        "code": 95
+      }
+    },
+    "fort-lauderdale": {
+      "2026-12-30": {
+        "highC": 19,
+        "rainPct": 56,
+        "code": 51
+      },
+      "2026-12-31": {
+        "highC": 20,
+        "rainPct": 27,
+        "code": 51
+      },
+      "2027-01-01": {
+        "highC": 22,
+        "rainPct": 1,
+        "code": 3
+      },
+      "2027-01-02": {
+        "highC": 23,
+        "rainPct": 2,
+        "code": 1
+      },
+      "2027-01-03": {
+        "highC": 22,
+        "rainPct": 4,
+        "code": 2
+      },
+      "2027-01-04": {
+        "highC": 23,
+        "rainPct": 29,
+        "code": 53
+      },
+      "2027-01-05": {
+        "highC": 22,
+        "rainPct": 39,
+        "code": 55
+      },
+      "2027-01-06": {
+        "highC": 25,
+        "rainPct": 41,
+        "code": 80
+      },
+      "2027-01-07": {
+        "highC": 22,
+        "rainPct": 27,
+        "code": 3
+      },
+      "2027-01-08": {
+        "highC": 23,
+        "rainPct": 18,
+        "code": 55
+      },
+      "2027-01-09": {
+        "highC": 24,
+        "rainPct": 30,
+        "code": 55
+      },
+      "2027-01-10": {
+        "highC": 24,
+        "rainPct": 39,
+        "code": 51
+      },
+      "2027-01-11": {
+        "highC": 25,
+        "rainPct": 28,
+        "code": 51
+      },
+      "2027-01-12": {
+        "highC": 27,
+        "rainPct": 19,
+        "code": 53
+      },
+      "2027-01-13": {
+        "highC": 24,
+        "rainPct": 29,
+        "code": 3
+      },
+      "2027-01-14": {
+        "highC": 22,
+        "rainPct": 27,
+        "code": 3
+      }
+    },
+    "honolulu": {
+      "2026-12-30": {
+        "highC": 26,
+        "rainPct": 18,
+        "code": 3
+      },
+      "2026-12-31": {
+        "highC": 26,
+        "rainPct": 12,
+        "code": 2
+      },
+      "2027-01-01": {
+        "highC": 25,
+        "rainPct": 25,
+        "code": 51
+      },
+      "2027-01-02": {
+        "highC": 26,
+        "rainPct": 42,
+        "code": 51
+      },
+      "2027-01-03": {
+        "highC": 25,
+        "rainPct": 27,
+        "code": 51
+      },
+      "2027-01-04": {
+        "highC": 26,
+        "rainPct": 2,
+        "code": 45
+      },
+      "2027-01-05": {
+        "highC": 26,
+        "rainPct": 2,
+        "code": 45
+      },
+      "2027-01-06": {
+        "highC": 26,
+        "rainPct": 10,
+        "code": 45
+      },
+      "2027-01-07": {
+        "highC": 27,
+        "rainPct": 8,
+        "code": 3
+      },
+      "2027-01-08": {
+        "highC": 27,
+        "rainPct": 4,
+        "code": 51
+      },
+      "2027-01-09": {
+        "highC": 26,
+        "rainPct": 4,
+        "code": 45
+      },
+      "2027-01-10": {
+        "highC": 27,
+        "rainPct": 4,
+        "code": 51
+      },
+      "2027-01-11": {
+        "highC": 27,
+        "rainPct": 5,
+        "code": 3
+      },
+      "2027-01-12": {
+        "highC": 27,
+        "rainPct": 15,
+        "code": 45
+      },
+      "2027-01-13": {
+        "highC": 25,
+        "rainPct": 22,
+        "code": 51
+      },
+      "2027-01-14": {
+        "highC": 22,
         "rainPct": 16,
         "code": 3
       }
     },
     "maui": {
-      "2026-12-28": {
-        "highC": 22,
-        "rainPct": 16,
-        "code": 45
-      },
-      "2026-12-29": {
-        "highC": 20,
-        "rainPct": 100,
-        "code": 51
-      },
       "2026-12-30": {
         "highC": 21,
-        "rainPct": 90,
+        "rainPct": 86,
         "code": 45
       },
       "2026-12-31": {
         "highC": 22,
-        "rainPct": 73,
-        "code": 51
+        "rainPct": 29,
+        "code": 45
       },
       "2027-01-01": {
-        "highC": 23,
-        "rainPct": 73,
+        "highC": 22,
+        "rainPct": 76,
         "code": 45
       },
       "2027-01-02": {
         "highC": 22,
-        "rainPct": 96,
+        "rainPct": 86,
         "code": 45
       },
       "2027-01-03": {
-        "highC": 21,
-        "rainPct": 88,
-        "code": 45
+        "highC": 22,
+        "rainPct": 100,
+        "code": 51
       },
       "2027-01-04": {
-        "highC": 20,
-        "rainPct": 97,
+        "highC": 21,
+        "rainPct": 98,
         "code": 45
       },
       "2027-01-05": {
-        "highC": 19,
-        "rainPct": 57,
+        "highC": 22,
+        "rainPct": 47,
         "code": 45
       },
       "2027-01-06": {
-        "highC": 21,
-        "rainPct": 36,
+        "highC": 22,
+        "rainPct": 39,
         "code": 45
       },
       "2027-01-07": {
-        "highC": 22,
-        "rainPct": 53,
+        "highC": 21,
+        "rainPct": 45,
         "code": 45
       },
       "2027-01-08": {
         "highC": 22,
-        "rainPct": 41,
+        "rainPct": 43,
         "code": 45
       },
       "2027-01-09": {
-        "highC": 22,
-        "rainPct": 31,
+        "highC": 20,
+        "rainPct": 51,
         "code": 45
       },
       "2027-01-10": {
-        "highC": 22,
-        "rainPct": 49,
+        "highC": 21,
+        "rainPct": 53,
         "code": 45
       },
       "2027-01-11": {
-        "highC": 21,
-        "rainPct": 50,
+        "highC": 22,
+        "rainPct": 65,
         "code": 45
       },
       "2027-01-12": {
         "highC": 23,
-        "rainPct": 19,
+        "rainPct": 75,
+        "code": 45
+      },
+      "2027-01-13": {
+        "highC": 21,
+        "rainPct": 51,
+        "code": 53
+      },
+      "2027-01-14": {
+        "highC": 20,
+        "rainPct": 23,
         "code": 45
       }
     },
     "tampa": {
-      "2026-12-28": {
-        "highC": 13,
-        "rainPct": 0,
-        "code": 3
-      },
-      "2026-12-29": {
+      "2026-12-30": {
         "highC": 15,
         "rainPct": 0,
         "code": 3
       },
-      "2026-12-30": {
+      "2026-12-31": {
         "highC": 17,
         "rainPct": 0,
         "code": 3
       },
-      "2026-12-31": {
-        "highC": 18,
-        "rainPct": 0,
-        "code": 0
-      },
       "2027-01-01": {
         "highC": 20,
         "rainPct": 0,
-        "code": 3
+        "code": 0
       },
       "2027-01-02": {
-        "highC": 21,
-        "rainPct": 1,
-        "code": 1
-      },
-      "2027-01-03": {
         "highC": 20,
         "rainPct": 0,
-        "code": 3
+        "code": 0
+      },
+      "2027-01-03": {
+        "highC": 21,
+        "rainPct": 0,
+        "code": 0
       },
       "2027-01-04": {
-        "highC": 24,
-        "rainPct": 13,
+        "highC": 20,
+        "rainPct": 4,
         "code": 3
       },
       "2027-01-05": {
-        "highC": 25,
-        "rainPct": 15,
-        "code": 3
-      },
-      "2027-01-06": {
-        "highC": 25,
-        "rainPct": 15,
-        "code": 3
-      },
-      "2027-01-07": {
-        "highC": 24,
-        "rainPct": 31,
-        "code": 53
-      },
-      "2027-01-08": {
         "highC": 23,
-        "rainPct": 26,
+        "rainPct": 31,
         "code": 51
       },
-      "2027-01-09": {
+      "2027-01-06": {
+        "highC": 20,
+        "rainPct": 31,
+        "code": 80
+      },
+      "2027-01-07": {
+        "highC": 23,
+        "rainPct": 21,
+        "code": 3
+      },
+      "2027-01-08": {
         "highC": 22,
-        "rainPct": 17,
-        "code": 2
+        "rainPct": 15,
+        "code": 3
+      },
+      "2027-01-09": {
+        "highC": 24,
+        "rainPct": 27,
+        "code": 3
       },
       "2027-01-10": {
-        "highC": 24,
-        "rainPct": 14,
-        "code": 53
+        "highC": 22,
+        "rainPct": 42,
+        "code": 80
       },
       "2027-01-11": {
-        "highC": 26,
-        "rainPct": 16,
-        "code": 55
+        "highC": 28,
+        "rainPct": 39,
+        "code": 53
       },
       "2027-01-12": {
-        "highC": 26,
-        "rainPct": 19,
-        "code": 80
+        "highC": 22,
+        "rainPct": 27,
+        "code": 81
+      },
+      "2027-01-13": {
+        "highC": 20,
+        "rainPct": 20,
+        "code": 3
+      },
+      "2027-01-14": {
+        "highC": 17,
+        "rainPct": 26,
+        "code": 3
       }
     }
   }
