@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T20:57:59+00:00",
+  "updatedAt": "2026-12-30T21:02:35+00:00",
   "updatedDateLabel": "Dec 30, 2026",
   "advisorySource": "live-travel-gc-ca",
-  "priceSource": "benchmark",
+  "priceSource": "serpapi-google-flights",
   "safeDestinations": [
     {
       "id": "aruba",
@@ -25,7 +25,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 790,
+          "price": 383,
           "typicalLow": 760,
           "typicalHigh": 1150,
           "duration": "5h 10m",
@@ -33,7 +33,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 1040,
+          "price": 629,
           "typicalLow": 920,
           "typicalHigh": 1380,
           "duration": "8h 25m",
@@ -41,7 +41,7 @@
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 1090,
+          "price": 678,
           "typicalLow": 980,
           "typicalHigh": 1450,
           "duration": "9h 40m",
@@ -71,7 +71,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 720,
+          "price": 435,
           "typicalLow": 680,
           "typicalHigh": 1040,
           "duration": "4h 05m",
@@ -79,7 +79,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 960,
+          "price": 618,
           "typicalLow": 880,
           "typicalHigh": 1290,
           "duration": "7h 50m",
@@ -87,7 +87,7 @@
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 1020,
+          "price": 680,
           "typicalLow": 940,
           "typicalHigh": 1380,
           "duration": "8h 55m",
@@ -117,7 +117,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 840,
+          "price": 722,
           "typicalLow": 780,
           "typicalHigh": 1160,
           "duration": "5h 20m",
@@ -125,7 +125,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 1080,
+          "price": 785,
           "typicalLow": 960,
           "typicalHigh": 1420,
           "duration": "9h 10m",
@@ -133,7 +133,7 @@
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 1140,
+          "price": 799,
           "typicalLow": 1020,
           "typicalHigh": 1490,
           "duration": "10h 15m",
@@ -163,7 +163,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 810,
+          "price": 796,
           "typicalLow": 760,
           "typicalHigh": 1120,
           "duration": "5h 15m",
@@ -171,7 +171,7 @@
           "airline": "Air Canada"
         },
         "YWG": {
-          "price": 1060,
+          "price": 1216,
           "typicalLow": 940,
           "typicalHigh": 1390,
           "duration": "8h 45m",
@@ -179,7 +179,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YVR": {
-          "price": 1120,
+          "price": 896,
           "typicalLow": 990,
           "typicalHigh": 1460,
           "duration": "9h 55m",
@@ -209,7 +209,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 890,
+          "price": 799,
           "typicalLow": 820,
           "typicalHigh": 1220,
           "duration": "5h 25m",
@@ -217,7 +217,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 1120,
+          "price": 1207,
           "typicalLow": 990,
           "typicalHigh": 1480,
           "duration": "9h 25m",
@@ -225,7 +225,7 @@
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 1190,
+          "price": 908,
           "typicalLow": 1060,
           "typicalHigh": 1560,
           "duration": "10h 30m",
@@ -255,7 +255,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 870,
+          "price": 888,
           "typicalLow": 800,
           "typicalHigh": 1190,
           "duration": "4h 55m",
@@ -263,7 +263,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 1090,
+          "price": 849,
           "typicalLow": 970,
           "typicalHigh": 1450,
           "duration": "9h 05m",
@@ -271,7 +271,7 @@
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 1160,
+          "price": 830,
           "typicalLow": 1040,
           "typicalHigh": 1520,
           "duration": "10h 10m",
@@ -301,7 +301,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 590,
+          "price": 504,
           "typicalLow": 560,
           "typicalHigh": 840,
           "duration": "2h 55m",
@@ -309,7 +309,7 @@
           "airline": "Air Canada / BermudAir"
         },
         "YWG": {
-          "price": 820,
+          "price": 1082,
           "typicalLow": 760,
           "typicalHigh": 1120,
           "duration": "6h 40m",
@@ -317,7 +317,7 @@
           "airline": "Air Canada"
         },
         "YVR": {
-          "price": 910,
+          "price": 769,
           "typicalLow": 840,
           "typicalHigh": 1220,
           "duration": "8h 25m",
@@ -347,7 +347,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 460,
+          "price": 294,
           "typicalLow": 420,
           "typicalHigh": 690,
           "duration": "3h 15m",
@@ -355,7 +355,7 @@
           "airline": "Air Canada / Porter"
         },
         "YWG": {
-          "price": 620,
+          "price": 968,
           "typicalLow": 560,
           "typicalHigh": 880,
           "duration": "5h 30m",
@@ -363,7 +363,7 @@
           "airline": "WestJet / Air Canada"
         },
         "YVR": {
-          "price": 690,
+          "price": 578,
           "typicalLow": 620,
           "typicalHigh": 950,
           "duration": "5h 40m",
@@ -393,7 +393,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 940,
+          "price": 624,
           "typicalLow": 860,
           "typicalHigh": 1280,
           "duration": "10h 15m",
@@ -401,7 +401,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 860,
+          "price": 949,
           "typicalLow": 790,
           "typicalHigh": 1180,
           "duration": "8h 45m",
@@ -409,7 +409,7 @@
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 640,
+          "price": 526,
           "typicalLow": 580,
           "typicalHigh": 920,
           "duration": "6h 15m",
@@ -439,7 +439,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 980,
+          "price": 1019,
           "typicalLow": 890,
           "typicalHigh": 1340,
           "duration": "10h 30m",
@@ -447,7 +447,7 @@
           "airline": "Air Canada / WestJet"
         },
         "YWG": {
-          "price": 890,
+          "price": 1029,
           "typicalLow": 820,
           "typicalHigh": 1240,
           "duration": "8h 30m",
@@ -455,7 +455,7 @@
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 660,
+          "price": 576,
           "typicalLow": 600,
           "typicalHigh": 960,
           "duration": "6h 05m",
@@ -485,7 +485,7 @@
       },
       "routes": {
         "YYZ": {
-          "price": 430,
+          "price": 328,
           "typicalLow": 390,
           "typicalHigh": 640,
           "duration": "3h 05m",
@@ -493,7 +493,7 @@
           "airline": "Air Canada / Porter"
         },
         "YWG": {
-          "price": 590,
+          "price": 744,
           "typicalLow": 530,
           "typicalHigh": 820,
           "duration": "5h 20m",
@@ -501,7 +501,7 @@
           "airline": "WestJet"
         },
         "YVR": {
-          "price": 680,
+          "price": 569,
           "typicalLow": 620,
           "typicalHigh": 920,
           "duration": "6h 55m",
