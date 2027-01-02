@@ -1539,7 +1539,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-note">
-        <strong>About live data &amp; pricing:</strong> <span id="last-updated-note">Auto-updates weekly via GitHub Actions.</span> Travel advisory levels are verified against official Government of Canada guidance on <strong>travel.gc.ca</strong>. Daily rain probability and temperatures are fetched live from <strong>Open-Meteo</strong> for each candidate week—any destination with likely rain (above your max rain threshold or ≥2 high-rain days) is automatically excluded for that week. Round-trip fares shown are representative CAD last-minute benchmark estimates unless a live Google Flights key is configured in your weekly updater; click <strong>Book on Google Flights</strong> to confirm exact live fares before booking.
+        <strong>About data &amp; pricing:</strong> <span id="last-updated-note">Prices as of Dec 30, 2026 (Google Flights CAD).</span> Flight prices shown are the round-trip CAD fares captured at the time of each weekly update. Travel advisory levels are verified against official Government of Canada guidance on <strong>travel.gc.ca</strong>. Daily rain probability and temperatures are fetched live from <strong>Open-Meteo</strong> for each candidate week—any destination with likely rain (above your max rain threshold or ≥2 high-rain days) is automatically excluded for that week.
       </div>
       <div class="footer-links">
         <a href="https://travel.gc.ca/travelling/advisories" target="_blank" rel="noopener noreferrer">Official Canada Travel Advisories ↗</a>
@@ -1562,217 +1562,513 @@
 
     // Safe destinations rated "Take normal security precautions" on travel.gc.ca (Dec 2026)
     let SAFE_DESTINATIONS = [
-      {
-        id: 'aruba',
-        name: 'Aruba',
-        region: 'Oranjestad · Eagle Beach',
-        code: 'AUA',
-        country: 'Aruba',
-        isUS: false,
-        lat: 12.5211,
-        lon: -69.9683,
-        image: 'aruba',
-        advisoryUrl: 'https://travel.gc.ca/destinations/aruba',
-        entryNote: 'No visa needed · Online ED Card required within 7 days before arrival.',
-        baseWeather: { highC: 29, seaC: 27, rainPct: 12, rainyDays: 0, cond: 'Sunny & breezy' },
-        routes: {
-          YYZ: { price: 790, typicalLow: 760, typicalHigh: 1150, duration: '5h 10m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 1040, typicalLow: 920, typicalHigh: 1380, duration: '8h 25m', stops: '1 stop', airline: 'WestJet / Air Canada' },
-          YVR: { price: 1090, typicalLow: 980, typicalHigh: 1450, duration: '9h 40m', stops: '1 stop', airline: 'Air Canada / United' },
-        }
+  {
+    "id": "aruba",
+    "name": "Aruba",
+    "region": "Oranjestad · Eagle Beach",
+    "code": "AUA",
+    "country": "Aruba",
+    "isUS": false,
+    "lat": 12.5211,
+    "lon": -69.9683,
+    "image": "aruba",
+    "advisoryUrl": "https://travel.gc.ca/destinations/aruba",
+    "entryNote": "No visa needed · Online ED Card required within 7 days before arrival.",
+    "baseWeather": {
+      "highC": 29,
+      "seaC": 27,
+      "rainPct": 12,
+      "rainyDays": 0,
+      "cond": "Sunny & breezy"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 383,
+        "typicalLow": 760,
+        "typicalHigh": 1150,
+        "duration": "5h 10m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
       },
-      {
-        id: 'grand-cayman',
-        name: 'Grand Cayman',
-        region: 'Seven Mile Beach · Cayman Islands',
-        code: 'GCM',
-        country: 'Cayman Islands',
-        isUS: false,
-        lat: 19.2951,
-        lon: -81.3692,
-        image: 'cayman',
-        advisoryUrl: 'https://travel.gc.ca/destinations/cayman-islands',
-        entryNote: 'Very low crime · No visa needed for stays up to 6 months.',
-        baseWeather: { highC: 28, seaC: 27, rainPct: 14, rainyDays: 0, cond: 'Clear & warm' },
-        routes: {
-          YYZ: { price: 720, typicalLow: 680, typicalHigh: 1040, duration: '4h 05m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 960, typicalLow: 880, typicalHigh: 1290, duration: '7h 50m', stops: '1 stop', airline: 'WestJet / Air Canada' },
-          YVR: { price: 1020, typicalLow: 940, typicalHigh: 1380, duration: '8h 55m', stops: '1 stop', airline: 'Air Canada / Delta' },
-        }
+      "YWG": {
+        "price": 629,
+        "typicalLow": 920,
+        "typicalHigh": 1380,
+        "duration": "8h 25m",
+        "stops": "1 stop",
+        "airline": "WestJet / Air Canada"
       },
-      {
-        id: 'barbados',
-        name: 'Barbados',
-        region: 'Bridgetown · Carlisle Bay',
-        code: 'BGI',
-        country: 'Barbados',
-        isUS: false,
-        lat: 13.0969,
-        lon: -59.6145,
-        image: 'barbados',
-        advisoryUrl: 'https://travel.gc.ca/destinations/barbados',
-        entryNote: 'No visa needed · Classic dry-season beach weather all winter.',
-        baseWeather: { highC: 29, seaC: 27, rainPct: 18, rainyDays: 0, cond: 'Mostly sunny' },
-        routes: {
-          YYZ: { price: 840, typicalLow: 780, typicalHigh: 1160, duration: '5h 20m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 1080, typicalLow: 960, typicalHigh: 1420, duration: '9h 10m', stops: '1 stop', airline: 'Air Canada' },
-          YVR: { price: 1140, typicalLow: 1020, typicalHigh: 1490, duration: '10h 15m', stops: '1 stop', airline: 'Air Canada' },
-        }
+      "YVR": {
+        "price": 678,
+        "typicalLow": 980,
+        "typicalHigh": 1450,
+        "duration": "9h 40m",
+        "stops": "1 stop",
+        "airline": "Air Canada / United"
+      }
+    }
+  },
+  {
+    "id": "grand-cayman",
+    "name": "Grand Cayman",
+    "region": "Seven Mile Beach · Cayman Islands",
+    "code": "GCM",
+    "country": "Cayman Islands",
+    "isUS": false,
+    "lat": 19.2951,
+    "lon": -81.3692,
+    "image": "cayman",
+    "advisoryUrl": "https://travel.gc.ca/destinations/cayman-islands",
+    "entryNote": "Very low crime · No visa needed for stays up to 6 months.",
+    "baseWeather": {
+      "highC": 28,
+      "seaC": 27,
+      "rainPct": 14,
+      "rainyDays": 0,
+      "cond": "Clear & warm"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 435,
+        "typicalLow": 680,
+        "typicalHigh": 1040,
+        "duration": "4h 05m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
       },
-      {
-        id: 'curacao',
-        name: 'Curaçao',
-        region: 'Willemstad · Westpunt Coves',
-        code: 'CUR',
-        country: 'Curaçao',
-        isUS: false,
-        lat: 12.1696,
-        lon: -68.9900,
-        image: 'curacao',
-        advisoryUrl: 'https://travel.gc.ca/destinations/curacao',
-        entryNote: 'Outside hurricane belt · Free Digital Immigration Card required online.',
-        baseWeather: { highC: 29, seaC: 27, rainPct: 15, rainyDays: 0, cond: 'Bright & dry' },
-        routes: {
-          YYZ: { price: 810, typicalLow: 760, typicalHigh: 1120, duration: '5h 15m', stops: 'Nonstop', airline: 'Air Canada' },
-          YWG: { price: 1060, typicalLow: 940, typicalHigh: 1390, duration: '8h 45m', stops: '1 stop', airline: 'Air Canada / WestJet' },
-          YVR: { price: 1120, typicalLow: 990, typicalHigh: 1460, duration: '9h 55m', stops: '1 stop', airline: 'Air Canada' },
-        }
+      "YWG": {
+        "price": 618,
+        "typicalLow": 880,
+        "typicalHigh": 1290,
+        "duration": "7h 50m",
+        "stops": "1 stop",
+        "airline": "WestJet / Air Canada"
       },
-      {
-        id: 'saint-lucia',
-        name: 'Saint Lucia',
-        region: 'Soufrière · Sugar Beach',
-        code: 'UVF',
-        country: 'Saint Lucia',
-        isUS: false,
-        lat: 13.8567,
-        lon: -61.0558,
-        image: 'saint_lucia',
-        advisoryUrl: 'https://travel.gc.ca/destinations/saint-lucia',
-        entryNote: 'No visa needed · Online electronic immigration form within 3 days of arrival.',
-        baseWeather: { highC: 28, seaC: 27, rainPct: 24, rainyDays: 0, cond: 'Warm & tropical' },
-        routes: {
-          YYZ: { price: 890, typicalLow: 820, typicalHigh: 1220, duration: '5h 25m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 1120, typicalLow: 990, typicalHigh: 1480, duration: '9h 25m', stops: '1 stop', airline: 'Air Canada' },
-          YVR: { price: 1190, typicalLow: 1060, typicalHigh: 1560, duration: '10h 30m', stops: '1 stop', airline: 'Air Canada' },
-        }
+      "YVR": {
+        "price": 680,
+        "typicalLow": 940,
+        "typicalHigh": 1380,
+        "duration": "8h 55m",
+        "stops": "1 stop",
+        "airline": "Air Canada / Delta"
+      }
+    }
+  },
+  {
+    "id": "barbados",
+    "name": "Barbados",
+    "region": "Bridgetown · Carlisle Bay",
+    "code": "BGI",
+    "country": "Barbados",
+    "isUS": false,
+    "lat": 13.0969,
+    "lon": -59.6145,
+    "image": "barbados",
+    "advisoryUrl": "https://travel.gc.ca/destinations/barbados",
+    "entryNote": "No visa needed · Classic dry-season beach weather all winter.",
+    "baseWeather": {
+      "highC": 29,
+      "seaC": 27,
+      "rainPct": 18,
+      "rainyDays": 0,
+      "cond": "Mostly sunny"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 722,
+        "typicalLow": 780,
+        "typicalHigh": 1160,
+        "duration": "5h 20m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
       },
-      {
-        id: 'antigua',
-        name: 'Antigua',
-        region: 'Dickenson Bay · Antigua & Barbuda',
-        code: 'ANU',
-        country: 'Antigua & Barbuda',
-        isUS: false,
-        lat: 17.1172,
-        lon: -61.8457,
-        image: 'antigua',
-        advisoryUrl: 'https://travel.gc.ca/destinations/antigua-and-barbuda',
-        entryNote: 'No visa needed · 365 beaches with gentle Caribbean winter surf.',
-        baseWeather: { highC: 28, seaC: 26, rainPct: 19, rainyDays: 0, cond: 'Sunny & calm' },
-        routes: {
-          YYZ: { price: 870, typicalLow: 800, typicalHigh: 1190, duration: '4h 55m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 1090, typicalLow: 970, typicalHigh: 1450, duration: '9h 05m', stops: '1 stop', airline: 'Air Canada' },
-          YVR: { price: 1160, typicalLow: 1040, typicalHigh: 1520, duration: '10h 10m', stops: '1 stop', airline: 'Air Canada' },
-        }
+      "YWG": {
+        "price": 785,
+        "typicalLow": 960,
+        "typicalHigh": 1420,
+        "duration": "9h 10m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
       },
-      {
-        id: 'bermuda',
-        name: 'Bermuda',
-        region: 'Horseshoe Bay · Atlantic',
-        code: 'BDA',
-        country: 'Bermuda',
-        isUS: false,
-        lat: 32.3078,
-        lon: -64.7505,
-        image: 'cayman',
-        advisoryUrl: 'https://travel.gc.ca/destinations/bermuda',
-        entryNote: 'No visa needed · Often cooler than true beach weather in Jan.',
-        baseWeather: { highC: 20, seaC: 20, rainPct: 34, rainyDays: 1, cond: 'Mild & breezy' },
-        routes: {
-          YYZ: { price: 590, typicalLow: 560, typicalHigh: 840, duration: '2h 55m', stops: 'Nonstop', airline: 'Air Canada / BermudAir' },
-          YWG: { price: 820, typicalLow: 760, typicalHigh: 1120, duration: '6h 40m', stops: '1 stop', airline: 'Air Canada' },
-          YVR: { price: 910, typicalLow: 840, typicalHigh: 1220, duration: '8h 25m', stops: '1 stop', airline: 'Air Canada' },
-        }
+      "YVR": {
+        "price": 799,
+        "typicalLow": 1020,
+        "typicalHigh": 1490,
+        "duration": "10h 15m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "curacao",
+    "name": "Curaçao",
+    "region": "Willemstad · Westpunt Coves",
+    "code": "CUR",
+    "country": "Curaçao",
+    "isUS": false,
+    "lat": 12.1696,
+    "lon": -68.99,
+    "image": "curacao",
+    "advisoryUrl": "https://travel.gc.ca/destinations/curacao",
+    "entryNote": "Outside hurricane belt · Free Digital Immigration Card required online.",
+    "baseWeather": {
+      "highC": 29,
+      "seaC": 27,
+      "rainPct": 15,
+      "rainyDays": 0,
+      "cond": "Bright & dry"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 796,
+        "typicalLow": 760,
+        "typicalHigh": 1120,
+        "duration": "5h 15m",
+        "stops": "Nonstop",
+        "airline": "Air Canada"
       },
-      // US warm destinations (toggleable via "Exclude US destinations")
-      {
-        id: 'fort-lauderdale',
-        name: 'Fort Lauderdale',
-        region: 'Miami & Gold Coast · Florida, US',
-        code: 'FLL',
-        country: 'United States',
-        isUS: true,
-        lat: 26.1224,
-        lon: -80.1373,
-        image: 'cayman',
-        advisoryUrl: 'https://travel.gc.ca/destinations/united-states',
-        entryNote: 'US preclearance available at YYZ/YWG/YVR · Valid passport or NEXUS.',
-        baseWeather: { highC: 25, seaC: 24, rainPct: 16, rainyDays: 0, cond: 'Sunny & mild' },
-        routes: {
-          YYZ: { price: 460, typicalLow: 420, typicalHigh: 690, duration: '3h 15m', stops: 'Nonstop', airline: 'Air Canada / Porter' },
-          YWG: { price: 620, typicalLow: 560, typicalHigh: 880, duration: '5h 30m', stops: '1 stop', airline: 'WestJet / Air Canada' },
-          YVR: { price: 690, typicalLow: 620, typicalHigh: 950, duration: '5h 40m', stops: 'Nonstop', airline: 'Air Canada' },
-        }
+      "YWG": {
+        "price": 1216,
+        "typicalLow": 940,
+        "typicalHigh": 1390,
+        "duration": "8h 45m",
+        "stops": "1 stop",
+        "airline": "Air Canada / WestJet"
       },
-      {
-        id: 'honolulu',
-        name: 'Honolulu',
-        region: 'Waikīkī · Oahu, Hawaii (US)',
-        code: 'HNL',
-        country: 'United States',
-        isUS: true,
-        lat: 21.3069,
-        lon: -157.8583,
-        image: 'maui',
-        advisoryUrl: 'https://travel.gc.ca/destinations/united-states',
-        entryNote: 'US preclearance available · Nonstop winter flights from YVR.',
-        baseWeather: { highC: 27, seaC: 25, rainPct: 15, rainyDays: 0, cond: 'Warm & sunny' },
-        routes: {
-          YYZ: { price: 940, typicalLow: 860, typicalHigh: 1280, duration: '10h 15m', stops: '1 stop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 860, typicalLow: 790, typicalHigh: 1180, duration: '8h 45m', stops: '1 stop', airline: 'WestJet' },
-          YVR: { price: 640, typicalLow: 580, typicalHigh: 920, duration: '6h 15m', stops: 'Nonstop', airline: 'Air Canada / WestJet' },
-        }
+      "YVR": {
+        "price": 896,
+        "typicalLow": 990,
+        "typicalHigh": 1460,
+        "duration": "9h 55m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "saint-lucia",
+    "name": "Saint Lucia",
+    "region": "Soufrière · Sugar Beach",
+    "code": "UVF",
+    "country": "Saint Lucia",
+    "isUS": false,
+    "lat": 13.8567,
+    "lon": -61.0558,
+    "image": "saint_lucia",
+    "advisoryUrl": "https://travel.gc.ca/destinations/saint-lucia",
+    "entryNote": "No visa needed · Online electronic immigration form within 3 days of arrival.",
+    "baseWeather": {
+      "highC": 28,
+      "seaC": 27,
+      "rainPct": 24,
+      "rainyDays": 0,
+      "cond": "Warm & tropical"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 799,
+        "typicalLow": 820,
+        "typicalHigh": 1220,
+        "duration": "5h 25m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
       },
-      {
-        id: 'maui',
-        name: 'Maui',
-        region: 'Wailea & Kaʻanapali · Hawaii (US)',
-        code: 'OGG',
-        country: 'United States',
-        isUS: true,
-        lat: 20.7984,
-        lon: -156.3319,
-        image: 'maui',
-        advisoryUrl: 'https://travel.gc.ca/destinations/united-states',
-        entryNote: 'US preclearance available · Whale-watching season peaks in Jan–Feb.',
-        baseWeather: { highC: 27, seaC: 25, rainPct: 13, rainyDays: 0, cond: 'Golden & sunny' },
-        routes: {
-          YYZ: { price: 980, typicalLow: 890, typicalHigh: 1340, duration: '10h 30m', stops: '1 stop', airline: 'Air Canada / WestJet' },
-          YWG: { price: 890, typicalLow: 820, typicalHigh: 1240, duration: '8h 30m', stops: '1 stop', airline: 'WestJet' },
-          YVR: { price: 660, typicalLow: 600, typicalHigh: 960, duration: '6h 05m', stops: 'Nonstop', airline: 'WestJet / Air Canada' },
-        }
+      "YWG": {
+        "price": 1207,
+        "typicalLow": 990,
+        "typicalHigh": 1480,
+        "duration": "9h 25m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
       },
-      {
-        id: 'tampa',
-        name: 'Tampa / Clearwater',
-        region: 'Gulf Coast Beaches · Florida, US',
-        code: 'TPA',
-        country: 'United States',
-        isUS: true,
-        lat: 27.9506,
-        lon: -82.4572,
-        image: 'antigua',
-        advisoryUrl: 'https://travel.gc.ca/destinations/united-states',
-        entryNote: 'US preclearance available · Check Florida health notice for Tampa Bay.',
-        baseWeather: { highC: 22, seaC: 20, rainPct: 17, rainyDays: 0, cond: 'Sunny & crisp' },
-        routes: {
-          YYZ: { price: 430, typicalLow: 390, typicalHigh: 640, duration: '3h 05m', stops: 'Nonstop', airline: 'Air Canada / Porter' },
-          YWG: { price: 590, typicalLow: 530, typicalHigh: 820, duration: '5h 20m', stops: '1 stop', airline: 'WestJet' },
-          YVR: { price: 680, typicalLow: 620, typicalHigh: 920, duration: '6h 55m', stops: '1 stop', airline: 'Air Canada / United' },
-        }
+      "YVR": {
+        "price": 908,
+        "typicalLow": 1060,
+        "typicalHigh": 1560,
+        "duration": "10h 30m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "antigua",
+    "name": "Antigua",
+    "region": "Dickenson Bay · Antigua & Barbuda",
+    "code": "ANU",
+    "country": "Antigua & Barbuda",
+    "isUS": false,
+    "lat": 17.1172,
+    "lon": -61.8457,
+    "image": "antigua",
+    "advisoryUrl": "https://travel.gc.ca/destinations/antigua-and-barbuda",
+    "entryNote": "No visa needed · 365 beaches with gentle Caribbean winter surf.",
+    "baseWeather": {
+      "highC": 28,
+      "seaC": 26,
+      "rainPct": 19,
+      "rainyDays": 0,
+      "cond": "Sunny & calm"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 888,
+        "typicalLow": 800,
+        "typicalHigh": 1190,
+        "duration": "4h 55m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
       },
-    ];
+      "YWG": {
+        "price": 849,
+        "typicalLow": 970,
+        "typicalHigh": 1450,
+        "duration": "9h 05m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      },
+      "YVR": {
+        "price": 830,
+        "typicalLow": 1040,
+        "typicalHigh": 1520,
+        "duration": "10h 10m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "bermuda",
+    "name": "Bermuda",
+    "region": "Horseshoe Bay · Atlantic",
+    "code": "BDA",
+    "country": "Bermuda",
+    "isUS": false,
+    "lat": 32.3078,
+    "lon": -64.7505,
+    "image": "cayman",
+    "advisoryUrl": "https://travel.gc.ca/destinations/bermuda",
+    "entryNote": "No visa needed · Often cooler than true beach weather in Jan.",
+    "baseWeather": {
+      "highC": 20,
+      "seaC": 20,
+      "rainPct": 34,
+      "rainyDays": 1,
+      "cond": "Mild & breezy"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 504,
+        "typicalLow": 560,
+        "typicalHigh": 840,
+        "duration": "2h 55m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / BermudAir"
+      },
+      "YWG": {
+        "price": 1082,
+        "typicalLow": 760,
+        "typicalHigh": 1120,
+        "duration": "6h 40m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      },
+      "YVR": {
+        "price": 769,
+        "typicalLow": 840,
+        "typicalHigh": 1220,
+        "duration": "8h 25m",
+        "stops": "1 stop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "fort-lauderdale",
+    "name": "Fort Lauderdale",
+    "region": "Miami & Gold Coast · Florida, US",
+    "code": "FLL",
+    "country": "United States",
+    "isUS": true,
+    "lat": 26.1224,
+    "lon": -80.1373,
+    "image": "cayman",
+    "advisoryUrl": "https://travel.gc.ca/destinations/united-states",
+    "entryNote": "US preclearance available at YYZ/YWG/YVR · Valid passport or NEXUS.",
+    "baseWeather": {
+      "highC": 25,
+      "seaC": 24,
+      "rainPct": 16,
+      "rainyDays": 0,
+      "cond": "Sunny & mild"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 294,
+        "typicalLow": 420,
+        "typicalHigh": 690,
+        "duration": "3h 15m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / Porter"
+      },
+      "YWG": {
+        "price": 968,
+        "typicalLow": 560,
+        "typicalHigh": 880,
+        "duration": "5h 30m",
+        "stops": "1 stop",
+        "airline": "WestJet / Air Canada"
+      },
+      "YVR": {
+        "price": 578,
+        "typicalLow": 620,
+        "typicalHigh": 950,
+        "duration": "5h 40m",
+        "stops": "Nonstop",
+        "airline": "Air Canada"
+      }
+    }
+  },
+  {
+    "id": "honolulu",
+    "name": "Honolulu",
+    "region": "Waikīkī · Oahu, Hawaii (US)",
+    "code": "HNL",
+    "country": "United States",
+    "isUS": true,
+    "lat": 21.3069,
+    "lon": -157.8583,
+    "image": "maui",
+    "advisoryUrl": "https://travel.gc.ca/destinations/united-states",
+    "entryNote": "US preclearance available · Nonstop winter flights from YVR.",
+    "baseWeather": {
+      "highC": 27,
+      "seaC": 25,
+      "rainPct": 15,
+      "rainyDays": 0,
+      "cond": "Warm & sunny"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 624,
+        "typicalLow": 860,
+        "typicalHigh": 1280,
+        "duration": "10h 15m",
+        "stops": "1 stop",
+        "airline": "Air Canada / WestJet"
+      },
+      "YWG": {
+        "price": 949,
+        "typicalLow": 790,
+        "typicalHigh": 1180,
+        "duration": "8h 45m",
+        "stops": "1 stop",
+        "airline": "WestJet"
+      },
+      "YVR": {
+        "price": 526,
+        "typicalLow": 580,
+        "typicalHigh": 920,
+        "duration": "6h 15m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / WestJet"
+      }
+    }
+  },
+  {
+    "id": "maui",
+    "name": "Maui",
+    "region": "Wailea & Kaʻanapali · Hawaii (US)",
+    "code": "OGG",
+    "country": "United States",
+    "isUS": true,
+    "lat": 20.7984,
+    "lon": -156.3319,
+    "image": "maui",
+    "advisoryUrl": "https://travel.gc.ca/destinations/united-states",
+    "entryNote": "US preclearance available · Whale-watching season peaks in Jan–Feb.",
+    "baseWeather": {
+      "highC": 27,
+      "seaC": 25,
+      "rainPct": 13,
+      "rainyDays": 0,
+      "cond": "Golden & sunny"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 1019,
+        "typicalLow": 890,
+        "typicalHigh": 1340,
+        "duration": "10h 30m",
+        "stops": "1 stop",
+        "airline": "Air Canada / WestJet"
+      },
+      "YWG": {
+        "price": 1029,
+        "typicalLow": 820,
+        "typicalHigh": 1240,
+        "duration": "8h 30m",
+        "stops": "1 stop",
+        "airline": "WestJet"
+      },
+      "YVR": {
+        "price": 576,
+        "typicalLow": 600,
+        "typicalHigh": 960,
+        "duration": "6h 05m",
+        "stops": "Nonstop",
+        "airline": "WestJet / Air Canada"
+      }
+    }
+  },
+  {
+    "id": "tampa",
+    "name": "Tampa / Clearwater",
+    "region": "Gulf Coast Beaches · Florida, US",
+    "code": "TPA",
+    "country": "United States",
+    "isUS": true,
+    "lat": 27.9506,
+    "lon": -82.4572,
+    "image": "antigua",
+    "advisoryUrl": "https://travel.gc.ca/destinations/united-states",
+    "entryNote": "US preclearance available · Check Florida health notice for Tampa Bay.",
+    "baseWeather": {
+      "highC": 22,
+      "seaC": 20,
+      "rainPct": 17,
+      "rainyDays": 0,
+      "cond": "Sunny & crisp"
+    },
+    "routes": {
+      "YYZ": {
+        "price": 328,
+        "typicalLow": 390,
+        "typicalHigh": 640,
+        "duration": "3h 05m",
+        "stops": "Nonstop",
+        "airline": "Air Canada / Porter"
+      },
+      "YWG": {
+        "price": 744,
+        "typicalLow": 530,
+        "typicalHigh": 820,
+        "duration": "5h 20m",
+        "stops": "1 stop",
+        "airline": "WestJet"
+      },
+      "YVR": {
+        "price": 569,
+        "typicalLow": 620,
+        "typicalHigh": 920,
+        "duration": "6h 55m",
+        "stops": "1 stop",
+        "airline": "Air Canada / United"
+      }
+    }
+  }
+];
 
     // Excluded by Government of Canada travel advisories (verified Dec 2026 on travel.gc.ca)
     let EXCLUDED_ADVISORIES = [
@@ -1835,7 +2131,8 @@
       maxRain: 30,       // Exclude destinations with likely rain above 30%
       dailyForecasts: {}, // id -> { dateISO: { highC, rainPct, code } }
       weatherLoaded: false,
-      priceSource: 'benchmark',
+      priceSource: "serpapi-google-flights",
+      updatedDateLabel: "Dec 30, 2026",
     };
 
     function toISO(d) {
@@ -1942,13 +2239,15 @@
       const nights = calcNights(depISO, retISO);
       const depDate = new Date(depISO + 'T12:00:00');
       const dow = depDate.getDay();
-      let adj = 0;
-      if (dow === 2 || dow === 3) adj -= 24;
-      if (dow === 5 || dow === 6) adj += 32;
-      if (nights <= 5) adj -= 18;
-      if (nights >= 9) adj += 28;
-
-      const price = Math.max(199, Math.round((r.price + adj) / 2) * 2);
+      let price = Math.round(r.price);
+      if (state.priceSource !== 'serpapi-google-flights') {
+        let adj = 0;
+        if (dow === 2 || dow === 3) adj -= 24;
+        if (dow === 5 || dow === 6) adj += 32;
+        if (nights <= 5) adj -= 18;
+        if (nights >= 9) adj += 28;
+        price = Math.max(199, Math.round((r.price + adj) / 2) * 2);
+      }
       const typicalMid = Math.round((r.typicalLow + r.typicalHigh) / 2);
       const savingsAmt = Math.max(0, typicalMid - price);
       const savingsPct = Math.round((savingsAmt / typicalMid) * 100);
@@ -2114,7 +2413,7 @@
             <div class="deal-media-scrim"></div>
             <div class="media-top">
               <span class="rank-pill">${rankLabel}</span>
-              <span class="discount-pill">${state.priceSource === 'serpapi-google-flights' ? `−${d.savingsPct}% vs typical` : 'Est. winter fare'}</span>
+              <span class="discount-pill">−${d.savingsPct}% vs typical</span>
             </div>
             <div class="media-bottom">
               <div>
@@ -2131,12 +2430,12 @@
           <div class="deal-body">
             <div class="price-row">
               <div class="price-main">
-                <span class="price-amount">${state.priceSource === 'serpapi-google-flights' ? `CA$${d.price}` : `~CA$${d.typicalLow}–$${d.typicalHigh}`}</span>
-                <span class="price-curr">${state.priceSource === 'serpapi-google-flights' ? 'round-trip' : 'est. RT'}</span>
+                <span class="price-amount">CA$${d.price}</span>
+                <span class="price-curr">round-trip</span>
               </div>
               <div class="price-compare">
-                <div class="price-typical">${state.priceSource === 'serpapi-google-flights' ? `Typical <s>CA$${d.typicalMid}</s>` : 'Peak winter range'}</div>
-                <div class="price-save">${state.priceSource === 'serpapi-google-flights' ? `Save ~CA$${d.savingsAmt}` : 'Live price on link'}</div>
+                <div class="price-typical">Typical <s>CA$${d.typicalMid}</s></div>
+                <div class="price-save">Save CA$${d.savingsAmt}</div>
               </div>
             </div>
 
@@ -2149,9 +2448,7 @@
                 <span class="meter-marker" style="left: ${d.meterPct}%;"></span>
               </div>
               <div class="meter-caption">
-                ${state.priceSource === 'serpapi-google-flights'
-                  ? `<strong>Great value:</strong> ${d.savingsPct}% below usual ${state.origin} → ${dest.code} prices (CA$${d.typicalLow}–$${d.typicalHigh}).`
-                  : `<strong>Estimated range:</strong> Typical last-minute winter fares for ${state.origin} → ${dest.code}. Check exact live price on Google Flights.`}
+                <strong>As of ${state.updatedDateLabel}:</strong> ${d.savingsPct > 0 ? `${d.savingsPct}% below usual` : 'Within typical'} ${state.origin} → ${dest.code} prices (CA$${d.typicalLow}–$${d.typicalHigh}).
               </div>
             </div>
 
@@ -2186,7 +2483,7 @@
 
             <div class="card-actions">
               <a class="btn-primary" href="${url}" target="_blank" rel="noopener noreferrer">
-                <span>${state.priceSource === 'serpapi-google-flights' ? 'Book on Google Flights' : 'Check Live Price on Google Flights'}</span>
+                <span>Book on Google Flights</span>
                 <span aria-hidden="true">→</span>
               </a>
               <button type="button" class="btn-ghost" data-copy="${state.origin} → ${dest.code} (${dest.name}) · ${datesText} · est. CA$${d.price} RT · ${url}">
@@ -2219,8 +2516,8 @@
             <span>${w.rainPct}% rain chance · Sea ${w.seaC}°C</span>
           </div>
           <div class="other-price">
-            <strong>${state.priceSource === 'serpapi-google-flights' ? `CA$${d.price}` : `~CA$${d.typicalLow}–$${d.typicalHigh}`}</strong>
-            <span class="${state.priceSource === 'serpapi-google-flights' && isGoodDeal ? '' : 'fair'}">${state.priceSource === 'serpapi-google-flights' ? `−${d.savingsPct}% vs CA$${d.typicalMid}` : 'Est. winter RT range'}</span>
+            <strong>CA$${d.price}</strong>
+            <span class="${isGoodDeal ? '' : 'fair'}">${d.savingsPct > 0 ? `−${d.savingsPct}% vs CA$${d.typicalMid}` : `As of ${state.updatedDateLabel}`}</span>
           </div>
           <div class="other-action">
             <a class="btn-sm" href="${url}" target="_blank" rel="noopener noreferrer">Google Flights →</a>
@@ -2506,12 +2803,12 @@
         if (payload.priceSource) {
           state.priceSource = payload.priceSource;
         }
+        if (payload.updatedDateLabel) {
+          state.updatedDateLabel = payload.updatedDateLabel;
+        }
         const noteEl = document.getElementById('last-updated-note');
         if (noteEl && payload.updatedDateLabel) {
-          const fareTag = payload.priceSource === 'serpapi-google-flights'
-            ? 'live Google Flights CAD fares'
-            : 'benchmark CAD fares';
-          noteEl.textContent = `Last weekly sync: ${payload.updatedDateLabel} (${fareTag}).`;
+          noteEl.textContent = `Prices as of ${payload.updatedDateLabel} (Google Flights CAD).`;
         }
         renderAdvisoryDrawer();
         render();
